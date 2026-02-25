@@ -9,3 +9,6 @@ tambien debes tener un editor de codigo
 ## author
 este proyecto fue creado por ashley barrios
 zfhgzfnhfhbetg
+
+# Date of meeting
+One week after first update
